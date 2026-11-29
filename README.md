@@ -33,4 +33,4 @@ This function allows you to create, delete, apply, and list snapshots of the vir
 
 ---
 
-<i><b>To contribute, simply fork the repository and create a pull request with your changes.</i></b>å
+<i><b>To contribute, simply fork the repository and create a pull request with your changes.</i></b>
