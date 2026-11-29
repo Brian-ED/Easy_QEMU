@@ -95,8 +95,8 @@ function _start()
 function _help()
 {
   echo "Example usage:"
-  echo "./easy_qemu create - Create a new qcow2 file"
-  echo "./easy_qemu start [QCOW2 FILE] [ISO] - Start the virtual machine with a specfic file"
+  echo "./easy_qemu.sh create - Create a new qcow2 file"
+  echo "./easy_qemu.sh start [QCOW2 FILE] [ISO] - Start the virtual machine with a specfic file"
   echo "./easy_qemu.sh snapshot create [SNAPSHOT_NAME] [QCOW2 FILE] - Make a snapshot"
   echo "./easy_qemu.sh snapshot delete [SNAPSHOT_NAME] [QCOW2 FILE] - Delete a snapshot"
   echo "./easy_qemu.sh snapshot apply [SNAPSHOT_NAME] [QCOW2 FILE] - Apply a snapshot"
